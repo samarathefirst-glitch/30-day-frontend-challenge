@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration</title>
+    </head>
+    <body>
+        <h1>Student Registration Form</h1>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Student Details</legend>
+                <p>
+                    <label for="fullname">Full Name</label><br>
+                    <input type="text" id="fullname" name="fullname" required>
+                </p>
+                <p>
+                    <label for="email">Email</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+                <p>
+                    <label for="password">Password</label><br>
+                    <input type="password" id="password" name="password" minlength="8">
+                </p>
+                <p>
+                    <label for="dob">Date of Birth</label><br>
+                    <input type="date" id="dob" name="dob" min="1960-01-01" max="2025-12-31">
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Gender</legend>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="male" name="gender" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="other" name="gender" value="other">
+                <label for="other">Other</label>
+            </fieldset>
+            <fieldset>
+                <legend>Course and Interests</legend>
+                <p>
+                    <label for="course">Course</label><br>
+                    <select id="course" name="course">
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="javascript">JavaScript</option>
+                    </select>
+                </p>
+                <p>Interests</p>
+                <input type="checkbox" id="int-web" name="interests" value="web">
+                <label for="int-web">Web design</label>
+
+                <input type="checkbox" id="int-games" name="interests" value="games">
+                <label for="int-games">Games</label>
+
+                <input type="checkbox" id="int-data" name="interests" value="data">
+                <label for="int-data">Data</label>
+                <p>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" cols="40"></textarea>
+                </p>
+            </fieldset>
+            <button type="submit">submit</button>
+            <button type="reset">reset</button>
+
+
+        </form>
+
+
+
+
+
+</html>
